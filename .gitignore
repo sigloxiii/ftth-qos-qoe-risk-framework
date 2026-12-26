@@ -7,3 +7,5 @@ config.local.yaml
 .env
 Thumbs.db
 .vscode/
+*.mp3
+*.mp4
